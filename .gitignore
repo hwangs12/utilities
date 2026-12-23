@@ -2,4 +2,5 @@ a.out
 bin/
 *.dSYM
 record.txt
+.DS_Store
 
