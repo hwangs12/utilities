@@ -1,6 +1,7 @@
 a.out
 bin/
-*.dSYM
+*.dSYM/
 record.txt
 .DS_Store
-
+*.o
+*.a
