@@ -5,3 +5,5 @@ record.txt
 .DS_Store
 *.o
 *.a
+main
+
