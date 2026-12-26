@@ -7,6 +7,7 @@
 #include <netdb.h>
 #include <arpa/inet.h>
 #include "addr_display.h"
+#include "test.h"
 
 int main(int argc, char *argv[]) {
     if (argc < 3) {
@@ -65,7 +66,7 @@ int main(int argc, char *argv[]) {
         
 
     }
-
+    printf("adding 3 to 4 is %d\n", add(3, 4));
 
 }
 

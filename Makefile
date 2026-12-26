@@ -1,8 +1,6 @@
 CC = gcc
 CFLAGS = -Wall -O2 -g
 
-# FILE := $(shell read -p "Enter: " enter ; echo $${enter})
-OBJDIR := build
 # USAGE: foreach var,list,expression
 SRCS	:= $(foreach d,$(wildcard */), $(wildcard $(d)*.c))
 DIRS 	:= $(dir $(SRCS)) 
