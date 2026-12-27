@@ -17,4 +17,5 @@ libmylib.a: $(OBJS)
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
-	rm libmylib.a main $(OBJS)
+	rm libmylib.a main $(OBJS) && \
+	rm -rf *.dSYM

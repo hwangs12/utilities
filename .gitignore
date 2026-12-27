@@ -6,4 +6,5 @@ record.txt
 *.o
 *.a
 main
+*.key
 
